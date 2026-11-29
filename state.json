@@ -69,7 +69,8 @@
     "https://octane.rent/rent-mercedes-e-dubai/",
     "https://octane.rent/rent-mercedes-v-class-dubai/",
     "https://octane.rent/rent-mercedes-c-class-dubai/",
-    "https://octane.rent/rent-mercedes-benz-gle-in-dubai/"
+    "https://octane.rent/rent-mercedes-benz-gle-in-dubai/",
+    "https://octane.rent/rent-mercedes-s-class-dubai/"
   ],
   "episodes": [
     {
@@ -1541,6 +1542,27 @@
       "pub_date": "Sat, 28 Nov 2026 16:24:33 +0000",
       "duration_sec": 385,
       "bytes": 6174434
+    },
+    {
+      "file": "2026-11-29-rent-mercedes-s-class-in-dubai.mp3",
+      "video": "2026-11-29-rent-mercedes-s-class-in-dubai.mp4",
+      "srt": "2026-11-29-rent-mercedes-s-class-in-dubai.srt",
+      "title": "Mercedes S-Class: A British Solo Drive Through Dubai",
+      "description": "Octane Drive Stories: a guest's experience with the Mercedes S-Class in Dubai: https://octane.rent/rent-mercedes-s-class-dubai/",
+      "youtube_title": "Review of Mercedes S-Class rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/4oSvBFVQoV0",
+      "plan": {
+        "story": "road-trip",
+        "guest": "uk-solo",
+        "expert_topic": "day-mileage",
+        "segment": "weekend-route",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/rent-mercedes-s-class-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2023/02/mercedes-s500-header.jpg",
+      "pub_date": "Sun, 29 Nov 2026 16:32:34 +0000",
+      "duration_sec": 459,
+      "bytes": 7358306
     }
   ]
 }
