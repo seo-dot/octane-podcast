@@ -70,7 +70,8 @@
     "https://octane.rent/rent-mercedes-v-class-dubai/",
     "https://octane.rent/rent-mercedes-c-class-dubai/",
     "https://octane.rent/rent-mercedes-benz-gle-in-dubai/",
-    "https://octane.rent/rent-mercedes-s-class-dubai/"
+    "https://octane.rent/rent-mercedes-s-class-dubai/",
+    "https://octane.rent/rent-mercedes-eqs-dubai/"
   ],
   "episodes": [
     {
@@ -1563,6 +1564,27 @@
       "pub_date": "Sun, 29 Nov 2026 16:32:34 +0000",
       "duration_sec": 459,
       "bytes": 7358306
+    },
+    {
+      "file": "2026-11-30-rent-mercedes-eqs-in-dubai.mp3",
+      "video": "2026-11-30-rent-mercedes-eqs-in-dubai.mp4",
+      "srt": "2026-11-30-rent-mercedes-eqs-in-dubai.srt",
+      "title": "Mercedes EQS: Anniversary Escape",
+      "description": "Octane Drive Stories: a guest's experience with the Mercedes EQS in Dubai: https://octane.rent/rent-mercedes-eqs-dubai/",
+      "youtube_title": "Review of Mercedes EQS rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/Ad3KaVRgbUg",
+      "plan": {
+        "story": "special-occasion",
+        "guest": "german-couple",
+        "expert_topic": "prohibited",
+        "segment": "car-duel",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/rent-mercedes-eqs-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2023/01/Mercedes-EQS-580-red-header.jpg",
+      "pub_date": "Mon, 30 Nov 2026 20:30:42 +0000",
+      "duration_sec": 293,
+      "bytes": 4701410
     }
   ]
 }
