@@ -71,7 +71,8 @@
     "https://octane.rent/rent-mercedes-c-class-dubai/",
     "https://octane.rent/rent-mercedes-benz-gle-in-dubai/",
     "https://octane.rent/rent-mercedes-s-class-dubai/",
-    "https://octane.rent/rent-mercedes-eqs-dubai/"
+    "https://octane.rent/rent-mercedes-eqs-dubai/",
+    "https://octane.rent/mercedes-rental-dubai/"
   ],
   "episodes": [
     {
@@ -1585,6 +1586,27 @@
       "pub_date": "Mon, 30 Nov 2026 20:30:42 +0000",
       "duration_sec": 293,
       "bytes": 4701410
+    },
+    {
+      "file": "2026-12-01-rent-mercedes-in-dubai.mp3",
+      "video": "2026-12-01-rent-mercedes-in-dubai.mp4",
+      "srt": "2026-12-01-rent-mercedes-in-dubai.srt",
+      "title": "Mercedes Magic in Dubai",
+      "description": "Octane Drive Stories: a guest's experience with the Mercedes in Dubai: https://octane.rent/mercedes-rental-dubai/",
+      "youtube_title": "Review of Mercedes rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/65A8ul-hj8M",
+      "plan": {
+        "story": "business-flex",
+        "guest": "indian-family",
+        "expert_topic": "deposit",
+        "segment": "place-of-week",
+        "giveaway": true
+      },
+      "source_url": "https://octane.rent/mercedes-rental-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2022/10/Mercedes.jpg",
+      "pub_date": "Tue, 01 Dec 2026 00:15:20 +0000",
+      "duration_sec": 238,
+      "bytes": 3814754
     }
   ]
 }

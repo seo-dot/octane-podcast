@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/octane-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:30:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:15:20 +0000</lastBuildDate>
     <itunes:author>Octane Rent</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/octane-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Daily reviews and real rental experiences with Octane Rent — luxury, sports and exotic cars in Dubai, Abu Dhabi, Sharjah and Miami. Book at https://octane.rent</itunes:summary>
+    <item>
+      <title>Mercedes Magic in Dubai</title>
+      <link>https://octane.rent/mercedes-rental-dubai/</link>
+      <description>Octane Drive Stories: a guest's experience with the Mercedes in Dubai: https://octane.rent/mercedes-rental-dubai/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/octane-podcast/episodes/2026-12-01-rent-mercedes-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/octane-podcast/episodes/2026-12-01-rent-mercedes-in-dubai.mp3" length="3814754" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Dec 2026 00:15:20 +0000</pubDate>
+      <itunes:duration>03:58</itunes:duration>
+    </item>
     <item>
       <title>Mercedes EQS: Anniversary Escape</title>
       <link>https://octane.rent/rent-mercedes-eqs-dubai/</link>
