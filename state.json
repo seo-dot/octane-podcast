@@ -72,7 +72,8 @@
     "https://octane.rent/rent-mercedes-benz-gle-in-dubai/",
     "https://octane.rent/rent-mercedes-s-class-dubai/",
     "https://octane.rent/rent-mercedes-eqs-dubai/",
-    "https://octane.rent/mercedes-rental-dubai/"
+    "https://octane.rent/mercedes-rental-dubai/",
+    "https://octane.rent/rent-bmw-x1-dubai/"
   ],
   "episodes": [
     {
@@ -1607,6 +1608,27 @@
       "pub_date": "Tue, 01 Dec 2026 00:15:20 +0000",
       "duration_sec": 238,
       "bytes": 3814754
+    },
+    {
+      "file": "2026-12-02-rent-bmw-x1-in-dubai.mp3",
+      "video": "2026-12-02-rent-bmw-x1-in-dubai.mp4",
+      "srt": "2026-12-02-rent-bmw-x1-in-dubai.srt",
+      "title": "BMW X1 Dubai Shoot Day with Octane Rent",
+      "description": "Octane Drive Stories: a guest's experience with the BMW X1 in Dubai: https://octane.rent/rent-bmw-x1-dubai/",
+      "youtube_title": "Review of BMW X1 rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/bTfjBLCWKZY",
+      "plan": {
+        "story": "content-shoot",
+        "guest": "saudi-local",
+        "expert_topic": "documents",
+        "segment": "rental-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/rent-bmw-x1-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2025/02/bmw_x1_dark_blue_01.jpg",
+      "pub_date": "Wed, 02 Dec 2026 05:07:37 +0000",
+      "duration_sec": 377,
+      "bytes": 6049250
     }
   ]
 }
