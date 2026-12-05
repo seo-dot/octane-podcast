@@ -74,7 +74,8 @@
     "https://octane.rent/rent-mercedes-eqs-dubai/",
     "https://octane.rent/mercedes-rental-dubai/",
     "https://octane.rent/rent-bmw-x1-dubai/",
-    "https://octane.rent/rent-bmw-x4-dubai/"
+    "https://octane.rent/rent-bmw-x4-dubai/",
+    "https://octane.rent/rent-bmw-8-dubai/"
   ],
   "episodes": [
     {
@@ -1651,6 +1652,27 @@
       "pub_date": "Fri, 04 Dec 2026 16:16:04 +0000",
       "duration_sec": 302,
       "bytes": 4835042
+    },
+    {
+      "file": "2026-12-05-rent-bmw-8-in-dubai.mp3",
+      "video": "2026-12-05-rent-bmw-8-in-dubai.mp4",
+      "srt": "2026-12-05-rent-bmw-8-in-dubai.srt",
+      "title": "Anniversary Escape in the BMW 8",
+      "description": "Octane Drive Stories: a guest's experience with the BMW 8 in Dubai: https://octane.rent/rent-bmw-8-dubai/",
+      "youtube_title": "Review of BMW 8 rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/wBAGnddhnCc",
+      "plan": {
+        "story": "weekend-escape",
+        "guest": "french-couple",
+        "expert_topic": "delivery",
+        "segment": "car-duel",
+        "giveaway": true
+      },
+      "source_url": "https://octane.rent/rent-bmw-8-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2024/04/bmw-m850i-grey-1.jpg",
+      "pub_date": "Sat, 05 Dec 2026 16:37:25 +0000",
+      "duration_sec": 496,
+      "bytes": 7950050
     }
   ]
 }
