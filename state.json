@@ -76,7 +76,8 @@
     "https://octane.rent/rent-bmw-x1-dubai/",
     "https://octane.rent/rent-bmw-x4-dubai/",
     "https://octane.rent/rent-bmw-8-dubai/",
-    "https://octane.rent/rent-bmw-4-dubai/"
+    "https://octane.rent/rent-bmw-4-dubai/",
+    "https://octane.rent/rent-bmw-3-dubai/"
   ],
   "episodes": [
     {
@@ -1695,6 +1696,27 @@
       "pub_date": "Sun, 06 Dec 2026 16:40:25 +0000",
       "duration_sec": 491,
       "bytes": 7870562
+    },
+    {
+      "file": "2026-12-08-rent-bmw-3-in-dubai.mp3",
+      "video": "2026-12-08-rent-bmw-3-in-dubai.mp4",
+      "srt": "2026-12-08-rent-bmw-3-in-dubai.srt",
+      "title": "First Time in Dubai: A BMW 3 Adventure from Palm to Desert",
+      "description": "Octane Drive Stories: a guest's experience with the BMW 3 in Dubai: https://octane.rent/rent-bmw-3-dubai/",
+      "youtube_title": "Review of BMW 3 rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/U0gY5U-5Iek",
+      "plan": {
+        "story": "road-trip",
+        "guest": "nigerian-solo",
+        "expert_topic": "fines-salik",
+        "segment": "rental-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/rent-bmw-3-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2024/09/bmw_320i_red_01.jpg",
+      "pub_date": "Tue, 08 Dec 2026 22:39:28 +0000",
+      "duration_sec": 554,
+      "bytes": 8873570
     }
   ]
 }

@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/octane-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:40:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:39:28 +0000</lastBuildDate>
     <itunes:author>Octane Rent</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/octane-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Daily reviews and real rental experiences with Octane Rent — luxury, sports and exotic cars in Dubai, Abu Dhabi, Sharjah and Miami. Book at https://octane.rent</itunes:summary>
+    <item>
+      <title>First Time in Dubai: A BMW 3 Adventure from Palm to Desert</title>
+      <link>https://octane.rent/rent-bmw-3-dubai/</link>
+      <description>Octane Drive Stories: a guest's experience with the BMW 3 in Dubai: https://octane.rent/rent-bmw-3-dubai/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/octane-podcast/episodes/2026-12-08-rent-bmw-3-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/octane-podcast/episodes/2026-12-08-rent-bmw-3-in-dubai.mp3" length="8873570" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 22:39:28 +0000</pubDate>
+      <itunes:duration>09:14</itunes:duration>
+    </item>
     <item>
       <title>Dream Day in a BMW 4: A Dubai Story</title>
       <link>https://octane.rent/rent-bmw-4-dubai/</link>
