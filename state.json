@@ -78,7 +78,8 @@
     "https://octane.rent/rent-bmw-8-dubai/",
     "https://octane.rent/rent-bmw-4-dubai/",
     "https://octane.rent/rent-bmw-3-dubai/",
-    "https://octane.rent/rent-bmw-1-dubai/"
+    "https://octane.rent/rent-bmw-1-dubai/",
+    "https://octane.rent/rent-bmw-7-dubai/"
   ],
   "episodes": [
     {
@@ -1739,6 +1740,27 @@
       "pub_date": "Wed, 09 Dec 2026 22:44:38 +0000",
       "duration_sec": 339,
       "bytes": 5437538
+    },
+    {
+      "file": "2026-12-10-rent-bmw-7-in-dubai.mp3",
+      "video": "2026-12-10-rent-bmw-7-in-dubai.mp4",
+      "srt": "2026-12-10-rent-bmw-7-in-dubai.srt",
+      "title": "BMW 7 in Dubai",
+      "description": "Octane Drive Stories: a guest's experience with the BMW 7 in Dubai: https://octane.rent/rent-bmw-7-dubai/",
+      "youtube_title": "Review of BMW 7 rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/tY33tF9Ccpg",
+      "plan": {
+        "story": "business-flex",
+        "guest": "emirati-local",
+        "expert_topic": "prohibited",
+        "segment": "car-duel",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/rent-bmw-7-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2025/10/bmw_740_individual_blue_silver_01.jpg",
+      "pub_date": "Thu, 10 Dec 2026 01:41:26 +0000",
+      "duration_sec": 279,
+      "bytes": 4479842
     }
   ]
 }
