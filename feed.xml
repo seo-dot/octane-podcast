@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/octane-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:00:35 +0000</lastBuildDate>
     <itunes:author>Octane Rent</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/octane-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Daily reviews and real rental experiences with Octane Rent — luxury, sports and exotic cars in Dubai, Abu Dhabi, Sharjah and Miami. Book at https://octane.rent</itunes:summary>
+    <item>
+      <title>BMW X3: Desert Dreams &amp; City Lights</title>
+      <link>https://octane.rent/rent-bmw-x3-in-dubai/</link>
+      <description>Octane Drive Stories: a guest's experience with the BMW X3 in Dubai: https://octane.rent/rent-bmw-x3-in-dubai/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/octane-podcast/episodes/2026-12-15-rent-bmw-x3-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/octane-podcast/episodes/2026-12-15-rent-bmw-x3-in-dubai.mp3" length="4556258" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 04:00:35 +0000</pubDate>
+      <itunes:duration>04:44</itunes:duration>
+    </item>
     <item>
       <title>Saudi Dream Drive: The BMW X6 on Dubai's Streets</title>
       <link>https://octane.rent/rent-bmw-x6-in-dubai/</link>
