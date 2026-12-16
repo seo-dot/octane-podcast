@@ -84,7 +84,8 @@
     "https://octane.rent/rent-bmw-x2-dubai/",
     "https://octane.rent/rent-bmw-m8-dubai/",
     "https://octane.rent/rent-bmw-x6-in-dubai/",
-    "https://octane.rent/rent-bmw-x3-in-dubai/"
+    "https://octane.rent/rent-bmw-x3-in-dubai/",
+    "https://octane.rent/rent-bmw-m5-in-dubai/"
   ],
   "episodes": [
     {
@@ -1871,6 +1872,27 @@
       "pub_date": "Tue, 15 Dec 2026 04:00:35 +0000",
       "duration_sec": 284,
       "bytes": 4556258
+    },
+    {
+      "file": "2026-12-16-rent-bmw-m5-series-in-dubai.mp3",
+      "video": "2026-12-16-rent-bmw-m5-series-in-dubai.mp4",
+      "srt": "2026-12-16-rent-bmw-m5-series-in-dubai.srt",
+      "title": "Anniversary in an M5: Dubai Nights",
+      "description": "Octane Drive Stories: a guest's experience with the BMW M5 Series in Dubai: https://octane.rent/rent-bmw-m5-in-dubai/",
+      "youtube_title": "Review of BMW M5 Series rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/uzrh58fKX2U",
+      "plan": {
+        "story": "special-occasion",
+        "guest": "french-couple",
+        "expert_topic": "fines-salik",
+        "segment": "rental-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/rent-bmw-m5-in-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2023/12/header-bmw-m5-competition-yellow.jpg",
+      "pub_date": "Wed, 16 Dec 2026 20:30:00 +0000",
+      "duration_sec": 498,
+      "bytes": 7973474
     }
   ]
 }
