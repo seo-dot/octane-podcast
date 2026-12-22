@@ -89,7 +89,8 @@
     "https://octane.rent/rent-bmw-xm-in-dubai/",
     "https://octane.rent/rent-bmw-m3-in-dubai/",
     "https://octane.rent/rent-bmw-m4-in-dubai/",
-    "https://octane.rent/rent-bmw-x5-in-dubai/"
+    "https://octane.rent/rent-bmw-x5-in-dubai/",
+    "https://octane.rent/bmw-rental-dubai/"
   ],
   "episodes": [
     {
@@ -1981,6 +1982,27 @@
       "pub_date": "Mon, 21 Dec 2026 17:08:56 +0000",
       "duration_sec": 380,
       "bytes": 6090338
+    },
+    {
+      "file": "2026-12-22-rent-bmw-in-dubai.mp3",
+      "video": "2026-12-22-rent-bmw-in-dubai.mp4",
+      "srt": "2026-12-22-rent-bmw-in-dubai.srt",
+      "title": "BMW Dream Day in Dubai",
+      "description": "Octane Drive Stories: a guest's experience with the BMW in Dubai: https://octane.rent/bmw-rental-dubai/",
+      "youtube_title": "Review of BMW rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/WiOc1m7GGoA",
+      "plan": {
+        "story": "dream-car-day",
+        "guest": "uk-solo",
+        "expert_topic": "age",
+        "segment": "weekend-route",
+        "giveaway": true
+      },
+      "source_url": "https://octane.rent/bmw-rental-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2022/10/BMW.jpg",
+      "pub_date": "Tue, 22 Dec 2026 15:15:39 +0000",
+      "duration_sec": 269,
+      "bytes": 4311650
     }
   ]
 }

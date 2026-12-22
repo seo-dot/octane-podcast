@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/octane-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:08:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:15:39 +0000</lastBuildDate>
     <itunes:author>Octane Rent</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/octane-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Daily reviews and real rental experiences with Octane Rent — luxury, sports and exotic cars in Dubai, Abu Dhabi, Sharjah and Miami. Book at https://octane.rent</itunes:summary>
+    <item>
+      <title>BMW Dream Day in Dubai</title>
+      <link>https://octane.rent/bmw-rental-dubai/</link>
+      <description>Octane Drive Stories: a guest's experience with the BMW in Dubai: https://octane.rent/bmw-rental-dubai/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/octane-podcast/episodes/2026-12-22-rent-bmw-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/octane-podcast/episodes/2026-12-22-rent-bmw-in-dubai.mp3" length="4311650" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 15:15:39 +0000</pubDate>
+      <itunes:duration>04:29</itunes:duration>
+    </item>
     <item>
       <title>BMW X5: A 48-Hour Dubai Weekend</title>
       <link>https://octane.rent/rent-bmw-x5-in-dubai/</link>
