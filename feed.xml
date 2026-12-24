@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/octane-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:15:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:07:31 +0000</lastBuildDate>
     <itunes:author>Octane Rent</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/octane-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Daily reviews and real rental experiences with Octane Rent — luxury, sports and exotic cars in Dubai, Abu Dhabi, Sharjah and Miami. Book at https://octane.rent</itunes:summary>
+    <item>
+      <title>Audi RS3 in Dubai: Palm, Hatta &amp; Desert Lights</title>
+      <link>https://octane.rent/rent-audi-rs3-dubai/</link>
+      <description>Octane Drive Stories: a guest's experience with the Audi RS3 in Dubai: https://octane.rent/rent-audi-rs3-dubai/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/octane-podcast/episodes/2026-12-24-rent-audi-rs3-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/octane-podcast/episodes/2026-12-24-rent-audi-rs3-in-dubai.mp3" length="5231330" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 15:07:31 +0000</pubDate>
+      <itunes:duration>05:26</itunes:duration>
+    </item>
     <item>
       <title>BMW Dream Day in Dubai</title>
       <link>https://octane.rent/bmw-rental-dubai/</link>
