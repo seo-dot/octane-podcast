@@ -91,7 +91,8 @@
     "https://octane.rent/rent-bmw-m4-in-dubai/",
     "https://octane.rent/rent-bmw-x5-in-dubai/",
     "https://octane.rent/bmw-rental-dubai/",
-    "https://octane.rent/rent-audi-rs3-dubai/"
+    "https://octane.rent/rent-audi-rs3-dubai/",
+    "https://octane.rent/rent-audi-a6-in-dubai/"
   ],
   "episodes": [
     {
@@ -2025,6 +2026,27 @@
       "pub_date": "Thu, 24 Dec 2026 15:07:31 +0000",
       "duration_sec": 326,
       "bytes": 5231330
+    },
+    {
+      "file": "2026-12-25-rent-audi-a6-in-dubai.mp3",
+      "video": "2026-12-25-rent-audi-a6-in-dubai.mp4",
+      "srt": "2026-12-25-rent-audi-a6-in-dubai.srt",
+      "title": "Audi A6 Anniversary Drive in Dubai",
+      "description": "Octane Drive Stories: a guest's experience with the Audi A6 in Dubai: https://octane.rent/rent-audi-a6-in-dubai/",
+      "youtube_title": "Review of Audi A6 rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/3HO-eCTZUMU",
+      "plan": {
+        "story": "special-occasion",
+        "guest": "indian-family",
+        "expert_topic": "insurance",
+        "segment": "place-of-week",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/rent-audi-a6-in-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2023/08/header-audi-a6-white-1.jpg",
+      "pub_date": "Fri, 25 Dec 2026 15:06:23 +0000",
+      "duration_sec": 409,
+      "bytes": 6551906
     }
   ]
 }
