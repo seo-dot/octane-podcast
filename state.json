@@ -97,7 +97,8 @@
     "https://octane.rent/rent-audi-a3-in-dubai/",
     "https://octane.rent/rent-audi-q8-in-dubai/",
     "https://octane.rent/rent-audi-q3-in-dubai/",
-    "https://octane.rent/rent-audi-r8-dubai/"
+    "https://octane.rent/rent-audi-r8-dubai/",
+    "https://octane.rent/audi-rental-dubai/"
   ],
   "episodes": [
     {
@@ -2157,6 +2158,27 @@
       "pub_date": "Thu, 31 Dec 2026 15:40:33 +0000",
       "duration_sec": 620,
       "bytes": 9921506
+    },
+    {
+      "file": "2027-01-01-rent-audi-in-dubai.mp3",
+      "video": "2027-01-01-rent-audi-in-dubai.mp4",
+      "srt": "2027-01-01-rent-audi-in-dubai.srt",
+      "title": "Audi in Dubai: A Chinese Couple's Luxury City Break",
+      "description": "Octane Drive Stories: a guest's experience with the Audi in Dubai: https://octane.rent/audi-rental-dubai/",
+      "youtube_title": "Review of Audi rental in Dubai with Octane Rent",
+      "youtube_url": "https://youtu.be/MQBNpyoqcCs",
+      "plan": {
+        "story": "road-trip",
+        "guest": "chinese-couple",
+        "expert_topic": "age",
+        "segment": "weekend-route",
+        "giveaway": false
+      },
+      "source_url": "https://octane.rent/audi-rental-dubai/",
+      "image": "https://octane.rent/wp-content/uploads/2023/06/header-audi-r8-blue.jpg",
+      "pub_date": "Fri, 01 Jan 2027 16:05:15 +0000",
+      "duration_sec": 604,
+      "bytes": 9681122
     }
   ]
 }
